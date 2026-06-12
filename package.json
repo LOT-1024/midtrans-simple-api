@@ -1,0 +1,21 @@
+{
+  "name": "payment-gateway",
+  "module": "app.ts",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "bun run src/app.ts",
+    "dev": "bun run --hot src/app.ts"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "@types/express": "^5.0.6"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1"
+  }
+}
